@@ -1,0 +1,11 @@
+{
+ "manifest_version":3,
+ "name":"同桌 · 放映室同步",
+ "version":"2.1.0",
+ "description":"将同桌自习室与 B 站原页播放器并排显示，同步播放进度与倍速。",
+ "background":{"service_worker":"windows.js"},
+ "content_scripts":[
+  {"matches":["https://*.trycloudflare.com/*","http://localhost/*","http://127.0.0.1/*"],"js":["room.js"]},
+  {"matches":["https://www.bilibili.com/video/*","https://www.bilibili.com/*/video/*","https://www.bilibili.com/*/bangumi/play/*","https://www.bilibili.com/bangumi/play/*"],"js":["sync.js"],"run_at":"document_start"}
+ ]
+}

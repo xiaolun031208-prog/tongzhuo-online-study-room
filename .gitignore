@@ -1,0 +1,16 @@
+*.db*
+*.sqlite*
+*.exe
+*.log
+*.pem
+*.key
+.env*
+*.bak
+*.zip
+!同桌放映室扩展.zip
+node_modules/
+runtime/
+vision/
+uploads/
+Bookshelf/
+backups/
